@@ -28,6 +28,25 @@ Personal, Git-native knowledge library — a Markdown archive with a Hugo static
 
 ---
 
+## 🧰 Live Tools
+
+Things you can open and use right now — no install. The full index lives on the [Tools page](https://theblackcat98.github.io/TheBlackCat/tools/).
+
+**On [TheBlackCat](https://theblackcat98.github.io/TheBlackCat/)**
+
+- [AETHER atelier](https://theblackcat98.github.io/TheBlackCat/aether-atelier/) — cosine-palette synthesizer driving a Clifford strange-attractor visualizer, with Albers contrast studies
+- [Anatomy](https://theblackcat98.github.io/TheBlackCat/anatomy/) — five machines as interactive isometric figures, each in a dark and a light build
+- [Mermaid.js Gallery](https://theblackcat98.github.io/TheBlackCat/mermaid-gallery/) — all 23 Mermaid v11 diagram types, each with a working example and copyable source
+- [TUI Design Study](https://theblackcat98.github.io/TheBlackCat/tui-design-study/) — interactive exhibit: ten rules of a convincing terminal interface
+
+**On [Online Tools](https://theblackcat98.github.io/Online-Tools/)**
+
+- [Color Token Workshop](https://theblackcat98.github.io/Online-Tools/color-token-workshop.html) — OKLCH palette builder with WCAG/APCA contrast checks and CSS/JSON export
+- [Mermaid Viewer](https://theblackcat98.github.io/Online-Tools/mermaid-viewer.html) — render Mermaid diagrams with pan/zoom, export SVG/PNG
+- [Hashes, encodings & converters](https://theblackcat98.github.io/Online-Tools/) — MD/SHA/Keccak/RIPEMD checksums, Base32/58/64, HTML/URL encoding, image converters
+
+---
+
 ## 📂 All Projects by Category
 
 ### TUI / terminal tools
