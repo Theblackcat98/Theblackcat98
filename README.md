@@ -41,8 +41,8 @@ Things you can open and use right now — no install. The full index lives on th
 
 **On [Online Tools](https://theblackcat98.github.io/Online-Tools/)**
 
-- [Color Token Workshop](https://theblackcat98.github.io/Online-Tools/color-token-workshop.html) — OKLCH palette builder with WCAG/APCA contrast checks and CSS/JSON export
-- [Mermaid Viewer](https://theblackcat98.github.io/Online-Tools/mermaid-viewer.html) — render Mermaid diagrams with pan/zoom, export SVG/PNG
+- [Color Token Workshop](https://theblackcat98.github.io/TheBlackCat/color-token-workshop/) — OKLCH palette builder with WCAG/APCA contrast checks and CSS/JSON export
+- [Mermaid Viewer](https://theblackcat98.github.io/TheBlackCat/mermaid-viewer/) — render Mermaid diagrams with pan/zoom, export SVG/PNG
 - [Hashes, encodings & converters](https://theblackcat98.github.io/Online-Tools/) — MD/SHA/Keccak/RIPEMD checksums, Base32/58/64, HTML/URL encoding, image converters
 
 ---
@@ -57,6 +57,7 @@ Things you can open and use right now — no install. The full index lives on th
 - [termux-ui](https://github.com/Theblackcat98/termux-ui) — Single-binary TUI for Termux: settings, extra keys, themes, fonts, and shell setup
 - [skillman](https://github.com/Theblackcat98/skillman) — Terminal skill manager for opencode: browse, preview, validate, edit and install skills
 - [llamacpp-runner](https://github.com/Theblackcat98/llamacpp-runner) — llama-deck: keyboard-first TUI and CLI for a managed llama.cpp server, with presets and live telemetry
+- [pomodoro](https://github.com/Theblackcat98/pomodoro) — Pomodoro timer TUI in Go with tasks, stats, settings and a status file for bars
 - [CL-AI](https://github.com/Theblackcat98/CL-AI) — Minimal CLI/TUI that turns a local LLM into bash command suggestions
 - [ASCII-Everything](https://github.com/Theblackcat98/ASCII-Everything) — A collection of Python and JavaScript tools and programs to play with the terminal — now the single ASCII hub, with ImageToAscii and mermaidCLI merged into it
 - [Text-Adventure-TUI](https://github.com/Theblackcat98/Text-Adventure-TUI) — LLM-powered terminal text-adventure engine with branching narratives and persistent saves
@@ -69,6 +70,7 @@ Things you can open and use right now — no install. The full index lives on th
 - [opencode-android](https://github.com/Theblackcat98/opencode-android) — Unofficial Android client app to drive OpenCode sessions
 - [agentconfigs](https://github.com/Theblackcat98/agentconfigs) — Personal storage and showcase for coding-agent configurations — skills, agents, commands, rules, and hooks kept as plain text
 - [PAGS](https://github.com/Theblackcat98/PAGS) — Portable Agent Guide System — written rules and records plus a checker that keeps AI coding agents aligned to a project's conventions
+- [live-edit](https://github.com/Theblackcat98/live-edit) — LiquidScribe: a local-first, voice-first note workspace where small local models converse, author edits and check them
 - [extensions](https://github.com/Theblackcat98/extensions) — Vicinae extensions published to the Vicinae store (fork, with my own contributions)
 - [Agora](https://github.com/Theblackcat98/Agora) — Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control (fork, with my own contributions)
 - [otg-bot](https://github.com/Theblackcat98/otg-bot) — URL keeper — a Bun service that ingests links from bookmarks and RSS feeds, stores clean text plus raw snapshots in SQLite, and makes everything searchable
@@ -84,9 +86,14 @@ Things you can open and use right now — no install. The full index lives on th
 - [Online-Tools](https://github.com/Theblackcat98/Online-Tools) — Small collection of browser-based utilities hosted on GitHub Pages
 - [Theblackcat98](https://github.com/Theblackcat98/Theblackcat98) — This profile repository — the index you're reading
 
+### 3D and visuals
+- [anatomy-threejs](https://github.com/Theblackcat98/anatomy-threejs) — Interactive isometric 3D cutaways of machines in Three.js, built with an agent workflow and verified headlessly
+- [axonometric-plates](https://github.com/Theblackcat98/axonometric-plates) — Architectural axonometric drawings that run in the browser, one HTML file per plate
+
 ### Hardware, config, misc
 - [backmydotfiles](https://github.com/Theblackcat98/backmydotfiles) — My personal dotfiles and machine setup, with Go-based tooling
 - [ESP32-CANBUS](https://github.com/Theblackcat98/ESP32-CANBUS) — Research notes and experiments on the ESP32 CAN bus peripheral
+- [esp32-s3-amoled-1.8](https://github.com/Theblackcat98/esp32-s3-amoled-1.8) — Full-duplex realtime voice agent firmware for the Waveshare ESP32-S3-Touch-AMOLED-1.8, talking to a local llama-server
 
 ### Archived
 Kept for reference; no longer maintained.
